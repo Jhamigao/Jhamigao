@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/josé-henrique-61590a254/">
+  <a href="https://www.linkedin.com/in/josé-oliveira-61590a254/">
     <img src="https://img.shields.io/badge/LinkedIn-181717?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:jhribeiro09@gmail.com">
